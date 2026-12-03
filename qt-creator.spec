@@ -12,10 +12,10 @@
 Summary:	Qt Creator is a lightweight, cross-platform IDE
 Name:		qt-creator
 Version:	21.0.0
-Release:	%{?beta:0.%{beta}.}2
+Release:	%{?beta:0.%{beta}.}3
 License:	LGPLv2+ and MIT
 Group:		Development/KDE and Qt
-Url:		https://qt.digia.com/products/developer-tools
+Url:		https://doc.qt.io/qtcreator/
 
 %if %{?beta:1}0
 Source0:	http://download.qt-project.org/development_releases/qtcreator/%(echo %{version} |cut -d. -f1-2)/%{version}-%{beta}/qt-creator-opensource-src-%{version}-%{beta}.tar.gz
